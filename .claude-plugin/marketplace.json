@@ -1,7 +1,13 @@
 {
   "name": "subagents-conductor",
-  "owner": { "name": "Naor-Yekutiely" },
-  "description": "A live pixel-art stage under the prompt showing every subagent's current action, model, effort, tokens and health (stuck / zombie), with one-click stop",
+  "owner": { "name": "Naor-Yekutiely", "url": "https://github.com/Naor-Yekutiely" },
+  "description": "Moved to Naor-Yekutiely/naor-kit. This marketplace forwards there, so existing installs keep updating.",
   "renames": { "conductor": "subagents-conductor" },
-  "plugins": [{ "name": "subagents-conductor", "source": "./" }]
+  "plugins": [
+    {
+      "name": "subagents-conductor",
+      "source": { "source": "git-subdir", "url": "https://github.com/Naor-Yekutiely/naor-kit.git", "path": "plugins/subagents-conductor" },
+      "description": "A live pixel-art stage under the prompt showing every subagent's current action, model, effort, tokens and health (stuck / zombie), with one-click stop"
+    }
+  ]
 }
